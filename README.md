@@ -73,6 +73,7 @@ I will continue updating this repository daily and track my progress throughout 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0410-split-array-largest-sum) |
@@ -109,6 +110,7 @@ I will continue updating this repository daily and track my progress throughout 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -122,6 +124,7 @@ I will continue updating this repository daily and track my progress throughout 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0088-merge-sorted-array) |
@@ -197,4 +200,8 @@ I will continue updating this repository daily and track my progress throughout 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
