@@ -108,6 +108,7 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0050-powx-n) |
 | [1903-largest-odd-number-in-string](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
@@ -207,4 +208,8 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
