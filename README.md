@@ -74,6 +74,7 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0022-generate-parentheses) |
 | [0118-pascals-triangle](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0410-split-array-largest-sum) |
@@ -115,6 +116,7 @@ I will continue updating this repository daily and track my progress throughout 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -202,6 +204,7 @@ I will continue updating this repository daily and track my progress throughout 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
@@ -212,4 +215,8 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0050-powx-n) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
