@@ -118,6 +118,7 @@ I will continue updating this repository daily and track my progress throughout 
 | [0005-longest-palindromic-substring](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0125-valid-palindrome) |
 | [1021-remove-outermost-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -135,6 +136,7 @@ I will continue updating this repository daily and track my progress throughout 
 | [0015-3sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0283-move-zeroes) |
 ## Quicksort
 |  |
