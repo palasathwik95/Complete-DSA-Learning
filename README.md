@@ -83,6 +83,7 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0013-roman-to-integer) |
+| [0138-copy-list-with-random-pointer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0229-majority-element-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -227,4 +228,8 @@ I will continue updating this repository daily and track my progress throughout 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0078-subsets) |
+## Linked List
+|  |
+| ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/palasathwik95/Complete-DSA-Learning/tree/master/0138-copy-list-with-random-pointer) |
 <!---LeetCode Topics End-->
